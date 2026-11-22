@@ -400,7 +400,7 @@ A comparative review and analysis of trajectory-prediction methods for autonomou
 
 **Reviewer**:
 - Conference Reviewer: [NeurIPS](https://neurips.cc/), [ICLR](https://iclr.cc/), [CVPR](https://cvpr.thecvf.com/), [AAAI](https://aaai.org/conference/aaai/aaai-26/), [RSS](https://roboticsconference.org/), [ICRA](https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra), [IROS](https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros), [IV](https://ieee-iv.org/), [ITSC](https://ieee-itsc.org/)
-- Journal Reviewer: [IJCV](https://link.springer.com/journal/11263), [RA-L](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7083369), [T-ITS](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6979), [T-IV](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7274857)
+- Journal Reviewer: [TPAMI](https://www.computer.org/csdl/journal/tp), [IJCV](https://link.springer.com/journal/11263), [RA-L](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7083369), [T-ITS](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6979), [T-IV](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7274857)
 
 # 🏓 Miscellaneous
 - I am a big fan of guitar, especially [Fingerstyle](https://en.wikipedia.org/wiki/Fingerstyle_guitar). My favorite acoustic guitarist is [Satoshi Gogo](https://en.gogosatoshi.com/). I also enjoy playing ping pong and badminton.
