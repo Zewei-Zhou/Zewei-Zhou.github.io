@@ -27,15 +27,14 @@ My work is generously supported by [Qualcomm Innovation Fellowship](https://www.
 # 🔥 News
 <div class="news-panel">
 <ul class="news-list">
+  <li><em>2026.12</em>: &nbsp;👏 &nbsp;<a href="https://jiagengliu02.github.io/AutoAgent0/">AutoAgent0</a> and <a href="https://spanvla.github.io/">SpanVLA</a> paper on an agentic runtime for safe closed-loop execution and learning from real-world negative-recovery samples with fast action bridging has been accepted by <a href="https://iclr.cc/Conferences/2027">ICLR 2027</a>!</li>
   <li><em>2026.10</em>: &nbsp;👏 &nbsp;<a href="https://veri-fine.github.io/">VeriFine</a> paper on scaling verification for self-improvement has been released! Access our <a href="https://github.com/NVlabs/alpajudge">AlpaJudge</a> here.</li>
-  <li><em>2026.10</em>: &nbsp;👏 &nbsp;<a href="https://jiagengliu02.github.io/AutoAgent0/">AutoAgent0</a> paper on an agentic runtime for safe closed-loop driving has been released!</li>
   <li><em>2026.09</em>: &nbsp;👏 &nbsp;<a href="https://arxiv.org/abs/2605.31572">nuReasoning</a> paper on reasoning-centric dataset and benchmark has been accepted by <a href="https://neurips.cc/Conferences/2026">NeurIPS 2026</a>!</li>
   <li><em>2026.09</em>: &nbsp;🎉 &nbsp;<a href="https://spanvla.github.io/">SpanVLA</a> paper won the <a href="https://drivex-workshop.github.io/eccv2026/">Best Innovation Paper Award</a> at the <a href="https://drivex-workshop.github.io/eccv2026/">ECCV 2026 DriveX Workshop</a>!</li>
   <li><em>2026.06</em>: &nbsp;👏 &nbsp;<a href="https://sherryliu3670.github.io/robopilot/">RoboPilot</a> paper on dynamic robotic manipulation has been accepted by <a href="https://www.rsj.or.jp/en/event/international/iros.html">IROS 2026</a>!</li>
   <li><em>2026.06</em>: &nbsp;✅ &nbsp;Join <a href="https://www.nvidia.com/en-us/research/">NVIDIA Research</a> as a Research Intern, focusing on the self-improvement of reasoning models.</li>
   <li><em>2026.05</em>: &nbsp;🎉 &nbsp;Honored to received the <a href="https://www.qualcomm.com/research/university-relations/innovation-fellowship/2026-north-america#:~:text=Zewei%20Zhou">Qualcomm Innovation Fellowship</a> together with my amazing teammate <a href="https://sethzhao506.github.io/">Seth Z. Zhao.</a></li>
   <li><em>2026.05</em>: &nbsp;👏 &nbsp;<a href="https://arxiv.org/abs/2605.10904">MDrive</a> paper on closed-loop cooperative driving has been released! Join our <a href="https://mdrive-challenge.github.io/">MDrive Challenge</a> in <a href="https://cvpr.thecvf.com/">CVPR 2026</a>!</li>
-  <li><em>2026.04</em>: &nbsp;👏 &nbsp;<a href="https://spanvla.github.io/">SpanVLA</a> paper on eficient action bridging and learning from negative-recovery samples for VLA has been released!</li>
   <li><em>2025.10</em>: &nbsp;🎉 &nbsp;<a href="https://mobility-lab.seas.ucla.edu/v2xpnp/">V2XPnP</a> paper won the <a href="">Best Paper Award (1st)</a> at the <a href="https://drivex-workshop.github.io/">ICCV 2025 DriveX Workshop</a>!</li>
   <li><em>2025.09</em>: &nbsp;🎉 &nbsp;Honored to be selected as an <a href="https://www.sciencehub.ucla.edu/2025-amazon-ai-phd-fellows/#main-footer">Amazon AI PhD Fellow</a> for 2025, and received the <a href="https://www.amazon.science/news/amazon-launches-68-million-ai-phd-fellowship-program">Amazon AI PhD Fellowship</a>.</li>
   <li><em>2025.09</em>: &nbsp;👏 &nbsp;<a href="https://arxiv.org/pdf/2506.13757">AutoVLA</a> paper on the VLA model for end-to-end autonomous driving has been accepted by <a href="https://neurips.cc/">NeurIPS 2025</a>!</li>
@@ -85,7 +84,7 @@ My work is generously supported by [Qualcomm Innovation Fellowship](https://www.
 
 </div>
 
-<div style="margin-bottom: 0.8em;"><a href="https://arxiv.org/abs/2610.18866">Arxiv (Preprint), 2026</a></div>
+<div style="margin-bottom: 0.8em;"><a href="https://iclr.cc/Conferences/2027">International Conference on Learning Representations (ICLR), 2027</a></div>
 
 <span style="display:inline-block; margin-left:-3px;"><a href="https://arxiv.org/pdf/2610.18866"><img src='images/paper.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://jiagengliu02.github.io/AutoAgent0/"><img src='images/project.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://github.com/jiagengliu02/AutoAgent0"><span style="display:inline-block; width:60px; overflow:hidden; vertical-align:-12%; line-height:0; position:relative; top:6px;"><img src="https://img.shields.io/github/stars/jiagengliu02/AutoAgent0?style=social&amp;label=Code&amp;logoColor=2c4a88" alt="Code" style="height: 21.6px; width: auto; max-width:none; display:block;" /></span></a></span>
 
@@ -105,7 +104,7 @@ My work is generously supported by [Qualcomm Innovation Fellowship](https://www.
 
 <!-- SpanVLA introduce a efficient action bridging with sparse KV-Cache and history initialization and learn from negative-recovery samples to improve the robustness. -->
 
-<div style="margin-bottom: 0.8em;"><a href="https://arxiv.org/abs/2604.19710">Arxiv (Preprint), 2026</a><br><span style="color:#ee9536;"><strong><a href="https://drivex-workshop.github.io/eccv2026/" style="color:#ee9536;">Best Innovation Paper Award, ECCV 2026 DriveX Workshop</a></strong></span></div>
+<div style="margin-bottom: 0.8em;"><a href="https://iclr.cc/Conferences/2027">International Conference on Learning Representations (ICLR), 2027</a><br><span style="color:#ee9536;"><strong><a href="https://drivex-workshop.github.io/eccv2026/" style="color:#ee9536;">Best Innovation Paper Award, ECCV 2026 DriveX Workshop</a></strong></span></div>
 
 <span style="display:inline-block; margin-left:-3px;"><a href="https://arxiv.org/pdf/2604.19710"><img src='images/paper.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://spanvla.github.io/"><img src='images/project.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://github.com/motional/SpanVLA"><span style="display:inline-block; width:60px; overflow:hidden; vertical-align:-12%; line-height:0; position:relative; top:6px;"><img src="https://img.shields.io/github/stars/motional/SpanVLA?style=social&label=Code&logoColor=2c4a88" alt="Code" style="height: 21.6px; width: auto; max-width:none; display:block;" /></span></a></span>
 
@@ -366,7 +365,7 @@ A comparative review and analysis of trajectory-prediction methods for autonomou
 - *2025.10* &nbsp; [Best Paper Award, ICCV 2025 DriveX Workshop](https://drivex-workshop.github.io/)
 <!-- - *2025.10* &nbsp; [NeurIPS 2025 Scholar Award](https://neurips.cc/) -->
 - *2025.09* &nbsp; [Amazon AI PhD Fellowship](https://www.sciencehub.ucla.edu/2025-amazon-ai-phd-fellows/#main-footer)
-- *2025.01* &nbsp; [Tier 1 Winner of U.S. DOT Intersection Safety Challenge](https://www.transportation.gov/briefing-room/us-dot-announces-winners-intersection-safety-challenge-stage-1b-system-assessment-and) with a $750k award
+- *2025.01* &nbsp; [Tier 1 Winner of U.S. DOT Intersection Safety Challenge](https://www.transportation.gov/briefing-room/us-dot-announces-winners-intersection-safety-challenge-stage-1b-system-assessment-and)
 - *2024.08* &nbsp; [Best Paper Award for Outstanding Survey](), [IEEE T-IV](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7274857)
 - *2023.06* &nbsp; Shanghai Outstanding Graduate (**Top 1%**)
 - *2022.11* &nbsp; Weichai Scholarship (**Top 2%**)
