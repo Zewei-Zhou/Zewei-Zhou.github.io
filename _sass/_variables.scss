@@ -94,10 +94,14 @@ $xing-color                 : #006567;
 
 
 /* links */
-$link-color                 : #2774ae;
+$heading-color              : #222e3a;
+$copy-color                 : #475362;
+$secondary-color            : #606d7b;
+$highlight-color            : #a95509;
+$link-color                 : #0967ae;
 $link-color-hover           : #005587;
 $link-color-visited         : $link-color;
-$masthead-link-color        : $primary-color;
+$masthead-link-color        : $secondary-color;
 $masthead-link-color-hover  : mix(#000, $primary-color, 25%);
 
 

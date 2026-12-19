@@ -27,24 +27,24 @@ My work is generously supported by [Qualcomm Innovation Fellowship](https://www.
 # 🔥 News
 <div class="news-panel">
 <ul class="news-list">
-  <li><em>2026.12</em>: &nbsp;👏 &nbsp;<a href="https://jiagengliu02.github.io/AutoAgent0/">AutoAgent0</a> and <a href="https://spanvla.github.io/">SpanVLA</a> paper on an agentic runtime for safe closed-loop execution and learning from real-world negative-recovery samples with fast action bridging has been accepted by <a href="https://iclr.cc/Conferences/2027">ICLR 2027</a>!</li>
-  <li><em>2026.10</em>: &nbsp;👏 &nbsp;<a href="https://veri-fine.github.io/">VeriFine</a> paper on scaling verification for self-improvement has been released! Access our <a href="https://github.com/NVlabs/alpajudge">AlpaJudge</a> here.</li>
-  <li><em>2026.09</em>: &nbsp;👏 &nbsp;<a href="https://arxiv.org/abs/2605.31572">nuReasoning</a> paper on reasoning-centric dataset and benchmark has been accepted by <a href="https://neurips.cc/Conferences/2026">NeurIPS 2026</a>!</li>
-  <li><em>2026.09</em>: &nbsp;🎉 &nbsp;<a href="https://spanvla.github.io/">SpanVLA</a> paper won the <a href="https://drivex-workshop.github.io/eccv2026/">Best Innovation Paper Award</a> at the <a href="https://drivex-workshop.github.io/eccv2026/">ECCV 2026 DriveX Workshop</a>!</li>
-  <li><em>2026.06</em>: &nbsp;👏 &nbsp;<a href="https://sherryliu3670.github.io/robopilot/">RoboPilot</a> paper on dynamic robotic manipulation has been accepted by <a href="https://www.rsj.or.jp/en/event/international/iros.html">IROS 2026</a>!</li>
-  <li><em>2026.06</em>: &nbsp;✅ &nbsp;Join <a href="https://www.nvidia.com/en-us/research/">NVIDIA Research</a> as a Research Intern, focusing on the self-improvement of reasoning models.</li>
-  <li><em>2026.05</em>: &nbsp;🎉 &nbsp;Honored to received the <a href="https://www.qualcomm.com/research/university-relations/innovation-fellowship/2026-north-america#:~:text=Zewei%20Zhou">Qualcomm Innovation Fellowship</a> together with my amazing teammate <a href="https://sethzhao506.github.io/">Seth Z. Zhao.</a></li>
-  <li><em>2026.05</em>: &nbsp;👏 &nbsp;<a href="https://arxiv.org/abs/2605.10904">MDrive</a> paper on closed-loop cooperative driving has been released! Join our <a href="https://mdrive-challenge.github.io/">MDrive Challenge</a> in <a href="https://cvpr.thecvf.com/">CVPR 2026</a>!</li>
-  <li><em>2025.10</em>: &nbsp;🎉 &nbsp;<a href="https://mobility-lab.seas.ucla.edu/v2xpnp/">V2XPnP</a> paper won the <a href="">Best Paper Award (1st)</a> at the <a href="https://drivex-workshop.github.io/">ICCV 2025 DriveX Workshop</a>!</li>
-  <li><em>2025.09</em>: &nbsp;🎉 &nbsp;Honored to be selected as an <a href="https://www.sciencehub.ucla.edu/2025-amazon-ai-phd-fellows/#main-footer">Amazon AI PhD Fellow</a> for 2025, and received the <a href="https://www.amazon.science/news/amazon-launches-68-million-ai-phd-fellowship-program">Amazon AI PhD Fellowship</a>.</li>
-  <li><em>2025.09</em>: &nbsp;👏 &nbsp;<a href="https://arxiv.org/pdf/2506.13757">AutoVLA</a> paper on the VLA model for end-to-end autonomous driving has been accepted by <a href="https://neurips.cc/">NeurIPS 2025</a>!</li>
-  <li><em>2025.06</em>: &nbsp;👏 &nbsp;<a href="https://mobility-lab.seas.ucla.edu/v2xpnp/">V2XPnP</a> and <a href="https://arxiv.org/pdf/2508.04682">TurboTrain</a> paper on the end-to-end multi-task framework for multi-agent multi-frame system and the efficient & balanced multi-task learning strategies for the system have been accepted by <a href="https://iccv.thecvf.com/">ICCV 2025</a>!</li>
+  <li><em>2026.12:</em> <span class="news-icon">👏</span> <a href="https://jiagengliu02.github.io/AutoAgent0/">AutoAgent0</a> and <a href="https://spanvla.github.io/">SpanVLA</a> paper on an agentic runtime for safe closed-loop execution and learning from real-world negative-recovery samples with fast action bridging has been accepted by <a href="https://iclr.cc/Conferences/2027">ICLR 2027</a>!</li>
+  <li><em>2026.10:</em> <span class="news-icon">👏</span> <a href="https://veri-fine.github.io/">VeriFine</a> paper on scaling verification for self-improvement has been released! Access our <a href="https://github.com/NVlabs/alpajudge">AlpaJudge</a> here.</li>
+  <li><em>2026.09:</em> <span class="news-icon">👏</span> <a href="https://arxiv.org/abs/2605.31572">nuReasoning</a> paper on reasoning-centric dataset and benchmark has been accepted by <a href="https://neurips.cc/Conferences/2026">NeurIPS 2026</a>!</li>
+  <li><em>2026.09:</em> <span class="news-icon">🎉</span> <a href="https://spanvla.github.io/">SpanVLA</a> paper won the <a href="https://drivex-workshop.github.io/eccv2026/">Best Innovation Paper Award</a> at the <a href="https://drivex-workshop.github.io/eccv2026/">ECCV 2026 DriveX Workshop</a>!</li>
+  <li><em>2026.06:</em> <span class="news-icon">👏</span> <a href="https://sherryliu3670.github.io/robopilot/">RoboPilot</a> paper on dynamic robotic manipulation has been accepted by <a href="https://www.rsj.or.jp/en/event/international/iros.html">IROS 2026</a>!</li>
+  <li><em>2026.06:</em> <span class="news-icon">✅</span> Join <a href="https://www.nvidia.com/en-us/research/">NVIDIA Research</a> as a Research Intern, focusing on the self-improvement of reasoning models.</li>
+  <li><em>2026.05:</em> <span class="news-icon">🎉</span> Honored to received the <a href="https://www.qualcomm.com/research/university-relations/innovation-fellowship/2026-north-america#:~:text=Zewei%20Zhou">Qualcomm Innovation Fellowship</a> together with my amazing teammate <a href="https://sethzhao506.github.io/">Seth Z. Zhao.</a></li>
+  <li><em>2026.05:</em> <span class="news-icon">👏</span> <a href="https://arxiv.org/abs/2605.10904">MDrive</a> paper on closed-loop cooperative driving has been released! Join our <a href="https://mdrive-challenge.github.io/">MDrive Challenge</a> in <a href="https://cvpr.thecvf.com/">CVPR 2026</a>!</li>
+  <li><em>2025.10:</em> <span class="news-icon">🎉</span> <a href="https://mobility-lab.seas.ucla.edu/v2xpnp/">V2XPnP</a> paper won the <a href="">Best Paper Award (1st)</a> at the <a href="https://drivex-workshop.github.io/">ICCV 2025 DriveX Workshop</a>!</li>
+  <li><em>2025.09:</em> <span class="news-icon">🎉</span> Honored to be selected as an <a href="https://www.sciencehub.ucla.edu/2025-amazon-ai-phd-fellows/#main-footer">Amazon AI PhD Fellow</a> for 2025, and received the <a href="https://www.amazon.science/news/amazon-launches-68-million-ai-phd-fellowship-program">Amazon AI PhD Fellowship</a>.</li>
+  <li><em>2025.09:</em> <span class="news-icon">👏</span> <a href="https://arxiv.org/pdf/2506.13757">AutoVLA</a> paper on the VLA model for end-to-end autonomous driving has been accepted by <a href="https://neurips.cc/">NeurIPS 2025</a>!</li>
+  <li><em>2025.06:</em> <span class="news-icon">👏</span> <a href="https://mobility-lab.seas.ucla.edu/v2xpnp/">V2XPnP</a> and <a href="https://arxiv.org/pdf/2508.04682">TurboTrain</a> paper on the end-to-end multi-task framework for multi-agent multi-frame system and the efficient & balanced multi-task learning strategies for the system have been accepted by <a href="https://iccv.thecvf.com/">ICCV 2025</a>!</li>
   <!-- <li><em>2025.06</em>: &nbsp;👏 Our <a href="https://arxiv.org/pdf/2506.15868v1">CooperRisk</a> paper on the cooperative multi-agent prediction and risk quantification has been accepted by <a href="https://www.iros25.org/">IROS 2025 (Oral)</a>.</li> -->
-  <li><em>2025.01</em>: &nbsp;👏 &nbsp;<a href="https://xiaomiaozhang.github.io/Co-MTP/">Co-MTP</a> paper on cooperative prediction framework with multi-temporal fusion has been accepted by <a href="https://2025.ieee-icra.org/">ICRA 2025</a>.</li>
+  <li><em>2025.01:</em> <span class="news-icon">👏</span> <a href="https://xiaomiaozhang.github.io/Co-MTP/">Co-MTP</a> paper on cooperative prediction framework with multi-temporal fusion has been accepted by <a href="https://2025.ieee-icra.org/">ICRA 2025</a>.</li>
   <!-- - *2025.01*: &nbsp;🎉 Our team secured the Tier 1 in the [U.S.DOT Intersection Safety Challenge](https://www.transportation.gov/briefing-room/us-dot-announces-winners-intersection-safety-challenge-stage-1b-system-assessment-and) with a $750k award! -->
-  <li><em>2024.08</em>: &nbsp;🎉 &nbsp;Our survey paper on trajectory prediction has been awarded as <a href="">Best Paper Award for Outstanding Survey</a> of <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7274857">IEEE T-IV</a>!</li>
-  <li><em>2024.07</em>: &nbsp;👏 &nbsp;<a href="https://mobility-lab.seas.ucla.edu/v2x-real/">V2X-Real</a> paper on multi-agents and multi-modal cooperative perception has been accepted by <a href="https://eccv.ecva.net/virtual/2024/poster/988">ECCV 2024</a>.</li>
-  <li><em>2023.06</em>: &nbsp;🎉 &nbsp;Shanghai Outstanding Graduate Honor!</li>
+  <li><em>2024.08:</em> <span class="news-icon">🎉</span> Our survey paper on trajectory prediction has been awarded as <a href="">Best Paper Award for Outstanding Survey</a> of <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7274857">IEEE T-IV</a>!</li>
+  <li><em>2024.07:</em> <span class="news-icon">👏</span> <a href="https://mobility-lab.seas.ucla.edu/v2x-real/">V2X-Real</a> paper on multi-agents and multi-modal cooperative perception has been accepted by <a href="https://eccv.ecva.net/virtual/2024/poster/988">ECCV 2024</a>.</li>
+  <li><em>2023.06:</em> <span class="news-icon">🎉</span> Shanghai Outstanding Graduate Honor!</li>
 </ul>
 </div>
 <!-- - *2025.01*: &nbsp;🎉 Our team secured the Tier 1 in the [U.S.DOT Intersection Safety Challenge](https://www.transportation.gov/briefing-room/us-dot-announces-winners-intersection-safety-challenge-stage-1b-system-assessment-and) with a $750k award! -->
@@ -52,7 +52,7 @@ My work is generously supported by [Qualcomm Innovation Fellowship](https://www.
 <!-- - *2022.03*: &nbsp;🎉 Our paper on speed prediction in transportation systems has been accepted by [iScience (Cell Press)](https://www.cell.com/iscience/home)！
 - *2021.12*: &nbsp;🤖 Our multiple automated guided vehicles (AGVs) passed through field testing and could coordinate movements with each other, [providing a valet experience](/#-project). -->
 
-# 📝 Selected Publications <span style="font-size: 1rem; font-weight: normal;"> | [See All Publications](https://scholar.google.com/citations?user=TzhyHbYAAAAJ) <a class="scholar-citations" href="https://scholar.google.com/citations?user=TzhyHbYAAAAJ" title="Google Scholar citations · Updated daily"><span>Citations</span> <span id="total_cit" aria-live="polite">—</span></a> | *: Equal Contributions, ‡: Project Leader </span>
+# <span class="publication-heading"><span>📝 Selected Publications</span> <span class="publication-links">[See All Publications](https://scholar.google.com/citations?user=TzhyHbYAAAAJ) <a class="scholar-citations" href="https://scholar.google.com/citations?user=TzhyHbYAAAAJ" title="Google Scholar citations · Updated daily"><span>Citations</span> <span id="total_cit" aria-live="polite">—</span></a></span> <span class="author-key">*: Equal Contributions, ‡: Project Leader</span></span>
 {: #publications}
 
 <div class='paper-box'><div class='paper-box-image'><img src='images/VeriFine_framework.svg' alt="VeriFine framework: policy improvement and judge calibration loops with animated flow" width="100%"></div>
@@ -62,11 +62,11 @@ My work is generously supported by [Qualcomm Innovation Fellowship](https://www.
 
 <div class="paper-authors" markdown="1">
 
-**Zewei Zhou**, <span style="color:#7a8288;">Rachel Luo, Yulong Cao, Chaowei Xiao, Chensheng Peng, Boyi Li, Thomas Tian, Zheng Lian, Yan Wang, Jiaqi Ma, Boris Ivanovic, Marco Pavone, Wenhao Ding</span>
+**Zewei Zhou**, <span>Rachel Luo, Yulong Cao, Chaowei Xiao, Chensheng Peng, Boyi Li, Thomas Tian, Zheng Lian, Yan Wang, Jiaqi Ma, Boris Ivanovic, Marco Pavone, Wenhao Ding</span>
 
 </div>
 
-<div style="margin-bottom: 1.2em;"><a href="https://arxiv.org/abs/2610.08761">Arxiv (Preprint), 2026</a><br><span style="color:#ee9536;"><strong><a href="https://developer.nvidia.com/blog/running-av-reasoning-models-within-onboard-compute-and-latency-limits/" style="color:#ee9536;">NVIDIA AlpaJudge for Alpamayo, Developed through VeriFine</a></strong></span></div>
+<div style="margin-bottom: 1.2em;"><a href="https://arxiv.org/abs/2610.08761">Arxiv (Preprint), 2026</a><br><span class="paper-highlight"><strong><a href="https://developer.nvidia.com/blog/running-av-reasoning-models-within-onboard-compute-and-latency-limits/">NVIDIA AlpaJudge for Alpamayo, Developed through VeriFine</a></strong></span></div>
 
 <span style="display:inline-block; margin-left:-3px;"><a href="https://arxiv.org/pdf/2610.08761"><img src='images/paper.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://veri-fine.github.io/"><img src='images/project.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://github.com/NVlabs/alpajudge"><span style="display:inline-block; width:60px; overflow:hidden; vertical-align:-12%; line-height:0; position:relative; top:6px;"><img src="https://img.shields.io/github/stars/NVlabs/alpajudge?style=social&amp;label=Code&amp;logoColor=2c4a88" alt="Code" style="height: 21.6px; width: auto; max-width:none; display:block;" /></span></a></span>
 
@@ -80,7 +80,7 @@ My work is generously supported by [Qualcomm Innovation Fellowship](https://www.
 
 <div class="paper-authors" markdown="1">
 
-<span style="color:#7a8288;">Jiageng Liu, Seth Z. Zhao<sup>‡</sup>, </span>**Zewei Zhou**<sup>‡</sup><span style="color:#7a8288;">, Alejandro Huerta, Aidan Bayer-Calvert, Yuxin Bao, Haotian Lin, Robert Spataru, Zijun Cui, Yining Hong, Bolei Zhou, Jiaqi Ma</span>
+<span>Jiageng Liu, Seth Z. Zhao<sup>‡</sup>, </span>**Zewei Zhou**<sup>‡</sup><span>, Alejandro Huerta, Aidan Bayer-Calvert, Yuxin Bao, Haotian Lin, Robert Spataru, Zijun Cui, Yining Hong, Bolei Zhou, Jiaqi Ma</span>
 
 </div>
 
@@ -98,13 +98,13 @@ My work is generously supported by [Qualcomm Innovation Fellowship](https://www.
 
 <div class="paper-authors" markdown="1">
 
-**Zewei Zhou***, <span style="color:#7a8288;">Ruining Yang*, Tony Qi, Yiluan Guo, Sherry X. Chen, Tao Feng, Kateryna Pistunova, Yishan Shen, Lili Su, Jiaqi Ma</span>
+**Zewei Zhou***, <span>Ruining Yang*, Tony Qi, Yiluan Guo, Sherry X. Chen, Tao Feng, Kateryna Pistunova, Yishan Shen, Lili Su, Jiaqi Ma</span>
 
 </div>
 
 <!-- SpanVLA introduce a efficient action bridging with sparse KV-Cache and history initialization and learn from negative-recovery samples to improve the robustness. -->
 
-<div style="margin-bottom: 0.8em;"><a href="https://iclr.cc/Conferences/2027">International Conference on Learning Representations (ICLR), 2027</a><br><span style="color:#ee9536;"><strong><a href="https://drivex-workshop.github.io/eccv2026/" style="color:#ee9536;">Best Innovation Paper Award, ECCV 2026 DriveX Workshop</a></strong></span></div>
+<div style="margin-bottom: 0.8em;"><a href="https://iclr.cc/Conferences/2027">International Conference on Learning Representations (ICLR), 2027</a><br><span class="paper-highlight"><strong><a href="https://drivex-workshop.github.io/eccv2026/">Best Innovation Paper Award, ECCV 2026 DriveX Workshop</a></strong></span></div>
 
 <span style="display:inline-block; margin-left:-3px;"><a href="https://arxiv.org/pdf/2604.19710"><img src='images/paper.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://spanvla.github.io/"><img src='images/project.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://github.com/motional/SpanVLA"><span style="display:inline-block; width:60px; overflow:hidden; vertical-align:-12%; line-height:0; position:relative; top:6px;"><img src="https://img.shields.io/github/stars/motional/SpanVLA?style=social&label=Code&logoColor=2c4a88" alt="Code" style="height: 21.6px; width: auto; max-width:none; display:block;" /></span></a></span>
 
@@ -120,7 +120,7 @@ My work is generously supported by [Qualcomm Innovation Fellowship](https://www.
 
 <div class="paper-authors" markdown="1">
 
-<span style="color:#7a8288;">Xinyi Liu, Mohammadreza Fani Sani, </span>**Zewei Zhou**<sup>†</sup><span style="color:#7a8288;">, Julius Wirbel, Bahram Zarrin, Roberto Galeazzi</span>
+<span>Xinyi Liu, Mohammadreza Fani Sani, </span>**Zewei Zhou**<sup>†</sup><span>, Julius Wirbel, Bahram Zarrin, Roberto Galeazzi</span>
 
 </div>
 
@@ -138,11 +138,11 @@ My work is generously supported by [Qualcomm Innovation Fellowship](https://www.
 
 <div class="paper-authors" markdown="1">
 
-<span style="color:#7a8288;">Zhiyu Huang\*, Johnson Liu\*, Rui Song\*,</span> **Zewei Zhou**<span style="color:#7a8288;">, Ruining Yang, Yun Zhang, Tianhui Cai, Hanyin Zhang, Mingxuan Gao, Valeria Xu, Jiali Chen, Yishan Shen, Yiluan Guo, Tony Qi, Jiaqi Ma</span>
+<span>Zhiyu Huang\*, Johnson Liu\*, Rui Song\*,</span> **Zewei Zhou**<span>, Ruining Yang, Yun Zhang, Tianhui Cai, Hanyin Zhang, Mingxuan Gao, Valeria Xu, Jiali Chen, Yishan Shen, Yiluan Guo, Tony Qi, Jiaqi Ma</span>
 
 </div>
 
-<div style="margin-bottom: 0.8em;"><a href="https://neurips.cc/Conferences/2026">Conference on Neural Information Processing Systems (NeurIPS), 2026.</a><br><span style="color:#ee9536;"><strong><a href="https://motional.com/news/cracking-long-tail-code-autonomous-driving-nureasoning" style="color:#ee9536;">Official nu-Dataset Series of Motional</a> (<a href="https://www.nuscenes.org/" style="color:#ee9536;">nuScenes</a>, <a href="https://www.nuscenes.org/nuplan" style="color:#ee9536;">nuPlan</a>, <a href="https://nureasoning.github.io/" style="color:#ee9536;">nuReasoning</a>)</strong></span></div>
+<div style="margin-bottom: 0.8em;"><a href="https://neurips.cc/Conferences/2026">Conference on Neural Information Processing Systems (NeurIPS), 2026.</a><br><span class="paper-highlight"><strong><a href="https://motional.com/news/cracking-long-tail-code-autonomous-driving-nureasoning">Official nu-Dataset Series of Motional</a> (<a href="https://www.nuscenes.org/">nuScenes</a>, <a href="https://www.nuscenes.org/nuplan">nuPlan</a>, <a href="https://nureasoning.github.io/">nuReasoning</a>)</strong></span></div>
 
 <span style="display:inline-block; margin-left:-3px;"><a href="https://arxiv.org/abs/2605.31572"><img src='images/paper.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://nureasoning.github.io/"><img src='images/project.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://huggingface.co/datasets/qixuewei/nuReasoning"><span style="display:inline-block; width:60px; overflow:hidden; vertical-align:-12%; line-height:0; position:relative; top:6px;"><img src="https://img.shields.io/github/stars/motional/SpanVLA?style=social&label=Code&logoColor=2c4a88" alt="Code" style="height: 21.6px; width: auto; max-width:none; display:block;" /></span></a></span>
 
@@ -159,7 +159,7 @@ My work is generously supported by [Qualcomm Innovation Fellowship](https://www.
 
 <div class="paper-authors" markdown="1">
 
-<span style="color:#7a8288;">Marco Coscoy*, </span> **Zewei Zhou**\*<sup>‡</sup>, <span style="color:#7a8288;">Seth Z. Zhao*<sup>‡</sup>, Henry Wei, Angela Magtoto, Johnson Liu, Rui Song, Walter Zimmer, Zhiyu Huang, Chen Tang, Bolei Zhou, Jiaqi Ma</span>
+<span>Marco Coscoy*, </span> **Zewei Zhou**\*<sup>‡</sup>, <span>Seth Z. Zhao*<sup>‡</sup>, Henry Wei, Angela Magtoto, Johnson Liu, Rui Song, Walter Zimmer, Zhiyu Huang, Chen Tang, Bolei Zhou, Jiaqi Ma</span>
 
 </div>
 
@@ -183,7 +183,7 @@ My work is generously supported by [Qualcomm Innovation Fellowship](https://www.
 
 <div class="paper-authors" markdown="1">
 
-**Zewei Zhou***, <span style="color:#7a8288;">Tianhui Cai*,Seth Z. Zhao,Yun Zhang,Zhiyu Huang,Bolei Zhou,Jiaqi Ma</span>
+**Zewei Zhou***, <span>Tianhui Cai*,Seth Z. Zhao,Yun Zhang,Zhiyu Huang,Bolei Zhou,Jiaqi Ma</span>
 
 </div>
 
@@ -204,13 +204,13 @@ My work is generously supported by [Qualcomm Innovation Fellowship](https://www.
 
 <div class="paper-authors" markdown="1">
 
-**Zewei Zhou**, <span style="color:#7a8288;">Hao Xiang, Zhaoliang Zheng, Seth Z Zhao, Mingyue Lei, Yun Zhang, Tianhui Cai, Xinyi Liu, Johnson Liu, Maheswari Bajji, Xin Xia, Zhiyu Huang, Bolei Zhou, Jiaqi Ma</span>
+**Zewei Zhou**, <span>Hao Xiang, Zhaoliang Zheng, Seth Z Zhao, Mingyue Lei, Yun Zhang, Tianhui Cai, Xinyi Liu, Johnson Liu, Maheswari Bajji, Xin Xia, Zhiyu Huang, Bolei Zhou, Jiaqi Ma</span>
 
 </div>
 
 <!-- V2XPnP includes the first open-source V2X spatio-temporal fusion framework for cooperative perception and prediction and the first real-world V2X sequential dataset featuring all V2X collaboration modes (VC, IC, V2V, I2I). -->
 
-<div style="margin-bottom: 0.8em;"><a href="https://iccv.thecvf.com/">IEEE/CVF International Conference on Computer Vision (ICCV), 2025</a><br><span style="color:#ee9536;"><strong>Best Paper Award, ICCV 2025 DriveX Workshop</strong></span></div>
+<div style="margin-bottom: 0.8em;"><a href="https://iccv.thecvf.com/">IEEE/CVF International Conference on Computer Vision (ICCV), 2025</a><br><span class="paper-highlight"><strong>Best Paper Award, ICCV 2025 DriveX Workshop</strong></span></div>
 
 <span style="display:inline-block; margin-left:-3px;"><a href="https://arxiv.org/pdf/2412.01812"><img src='images/paper.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://mobility-lab.seas.ucla.edu/v2xpnp/"><img src='images/project.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://github.com/Zewei-Zhou/V2XPnP"><span style="display:inline-block; width:60px; overflow:hidden; vertical-align:-12%; line-height:0; position:relative; top:6px;"><img src="https://img.shields.io/github/stars/Zewei-Zhou/V2XPnP?style=social&label=Code&logoColor=2c4a88" alt="Code" style="height: 21.6px; width: auto; max-width:none; display:block;" /></span></a></span>
 
@@ -224,7 +224,7 @@ My work is generously supported by [Qualcomm Innovation Fellowship](https://www.
 
 <div class="paper-authors" markdown="1">
 
-**Zewei Zhou***, <span style="color:#7a8288;"> Seth Z. Zhao*, Tianhui Cai, Zhiyu Huang, Bolei Zhou, Jiaqi Ma </span>
+**Zewei Zhou***, <span> Seth Z. Zhao*, Tianhui Cai, Zhiyu Huang, Bolei Zhou, Jiaqi Ma </span>
 
 </div>
 
@@ -244,7 +244,7 @@ My work is generously supported by [Qualcomm Innovation Fellowship](https://www.
 
 <div class="paper-authors" markdown="1">
 
-<span style="color:#7a8288;">Mingyue Lei*, </span> **Zewei Zhou**\*, <span style="color:#7a8288;"> Hongchen Li, Jiaqi Ma, Jia Hu</span>
+<span>Mingyue Lei*, </span> **Zewei Zhou**\*, <span> Hongchen Li, Jiaqi Ma, Jia Hu</span>
 
 </div>
 
@@ -264,7 +264,7 @@ RiskMM is an interpretable end-to-end cooperative driving framework by incorpora
 
 <div class="paper-authors" markdown="1">
 
-<span style="color:#7a8288;">Xinyu Zhang*, </span> **Zewei Zhou**\*, <span style="color:#7a8288;"> Zhaoyi Wang, Yangjie Ji, Yanjun Huang, Hong Chen</span>
+<span>Xinyu Zhang*, </span> **Zewei Zhou**\*, <span> Zhaoyi Wang, Yangjie Ji, Yanjun Huang, Hong Chen</span>
 
 </div>
 
@@ -286,7 +286,7 @@ RiskMM is an interpretable end-to-end cooperative driving framework by incorpora
 
 <div class="paper-authors" markdown="1">
 
-<span style="color:#7a8288;">Hao Xiang, Zhaoliang Zheng, Xin Xia, Runsheng Xu, Letian Gao,</span> **Zewei Zhou**<span style="color:#7a8288;">, Xu Han, Xinkai Ji, Mingxi Li, Zonglin Meng, Jin Li, Mingyue Lei, Zhaoyang Ma, Zihang He, Haoxuan Ma, Yunshuang Yuan, Yingqian Zhao, Jiaqi Ma</span>
+<span>Hao Xiang, Zhaoliang Zheng, Xin Xia, Runsheng Xu, Letian Gao,</span> **Zewei Zhou**<span>, Xu Han, Xinkai Ji, Mingxi Li, Zonglin Meng, Jin Li, Mingyue Lei, Zhaoyang Ma, Zihang He, Haoxuan Ma, Yunshuang Yuan, Yingqian Zhao, Jiaqi Ma</span>
 
 </div>
 
@@ -320,7 +320,7 @@ A complete picture of speed prediction and comprehensive analysis on speed predi
 
 <div class="paper-authors" markdown="1">
 
-<span style="color:#7a8288;"> Yanjun Huang, Jiatong Du, Ziru Yang,</span> **Zewei Zhou**<span style="color:#7a8288;">, Lin Zhang, Hong Chen</span>
+<span> Yanjun Huang, Jiatong Du, Ziru Yang,</span> **Zewei Zhou**<span>, Lin Zhang, Hong Chen</span>
 
 </div>
 

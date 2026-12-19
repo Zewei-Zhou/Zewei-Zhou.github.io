@@ -60,7 +60,10 @@
         margin-top: -10em;
     }
   }
+  line-height: 1.68;
+
   h1 {
+    color: $heading-color;
     margin-top: 1em;
     padding-bottom: 0.5em;
     border-bottom: 1px solid $border-color;
@@ -68,13 +71,12 @@
 
   p, li, dl {
     font-size: 1em;
-    color: mix(#fff, $text-color, 15%);
+    color: $copy-color;
   }
 
   strong,
   b {
-    color: mix(#fff, $text-color, 2%);
-    // color: $text-color;
+    color: $heading-color;
   }
 
   /* let explicit inline color wrappers (e.g., span style="color:...") win */

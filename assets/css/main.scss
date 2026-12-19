@@ -57,6 +57,7 @@
         order: 2;
         img, video {
             max-width: 400px;
+            border-radius: 9px;
             box-shadow: 3px 3px 6px #888;
             object-fit: cover;
         }
@@ -72,6 +73,7 @@
 
             p {
                 font-size: 1em;
+                color: $secondary-color;
                 margin: 0;
             }
         }
@@ -118,21 +120,112 @@ h1:before, .anchor:before {
     font-size: .8em;
 }
 
+/* Keep the date and event icon aligned when a news item wraps. */
 .news-panel {
     margin-bottom: 1.4em;
-    padding: 0.8em 1em;
+    padding: .6em 0;
 
     .news-list {
+        list-style: none;
         margin: 0;
-        padding-left: 1.2em;
-        max-height: 15em;
+        padding: 0 .75em 0 0;
+        max-height: 16em;
         overflow-y: auto;
-        padding-right: 0.4em;
+        scrollbar-width: thin;
+        scrollbar-color: #aac5da transparent;
     }
 
-    .news-list li {
-        margin-bottom: 0.45em;
+    li {
+        position: relative;
+        margin: 0;
+        padding: 0 0 .65em 7.4em;
+
+        &:before {
+            content: "";
+            position: absolute;
+            top: .84em;
+            left: 4px;
+            margin-top: -3.5px;
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #8aafcc;
+        }
+
+        &:first-child:before {
+            background: $link-color;
+            box-shadow: 0 0 0 4px #eaf3fb;
+        }
+
+        &:not(:last-child):after {
+            content: "";
+            position: absolute;
+            left: 7px;
+            top: calc(.84em + 6px);
+            bottom: calc(6px - .84em);
+            width: 1px;
+            background: #d4e2ec;
+        }
     }
+
+    em {
+        position: absolute;
+        left: 1.5em;
+        color: $secondary-color;
+        font-style: normal;
+        font-variant-numeric: tabular-nums;
+    }
+
+    .news-icon { position: absolute; left: 5.7em; }
+
+    @media (max-width: 600px) {
+        li { padding-left: 1.4em; }
+        em, .news-icon { position: static; }
+    }
+}
+
+#publications { scroll-margin-top: 1.5em; }
+
+.publication-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .4em .6em;
+    line-height: 1.4;
+
+    .publication-links, .author-key {
+        font-size: 1rem;
+        font-weight: normal;
+    }
+
+    .publication-links {
+        border-left: 1px solid #bdc9d4;
+        padding-left: .8em;
+        white-space: nowrap;
+    }
+
+    .author-key {
+        color: $secondary-color;
+        font-size: .9rem;
+        margin-left: auto;
+        text-align: right;
+    }
+
+    // Below the wide breakpoint the theme caps the article at 705px.
+    @media (min-width: 720px) and (max-width: 1279px) {
+        column-gap: 8px;
+        .publication-links { font-size: 14px; padding-left: 8px; }
+        .scholar-citations { margin-left: 0; }
+        .author-key { font-size: 12px; }
+    }
+
+    @media (max-width: 719px) {
+        .publication-links { padding-left: 0; border: 0; }
+    }
+}
+
+.page__content .paper-highlight {
+    &, strong, a { color: $highlight-color; }
 }
 
 .talks-list {
