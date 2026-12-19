@@ -149,3 +149,19 @@ h1:before, .anchor:before {
         white-space: nowrap;
     }
 }
+
+.scholar-citations {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35em;
+    padding: 0.15em 0.5em;
+    margin-left: 0.4em;
+    border: 1px solid #d8e2eb;
+    border-radius: 4px;
+    background: #f4f7fa;
+    font-size: 0.85em;
+    line-height: 1.4;
+    vertical-align: middle;
+    white-space: nowrap;
+    text-decoration: none;
+}

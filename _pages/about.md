@@ -52,7 +52,7 @@ My work is generously supported by [Qualcomm Innovation Fellowship](https://www.
 <!-- - *2022.03*: &nbsp;🎉 Our paper on speed prediction in transportation systems has been accepted by [iScience (Cell Press)](https://www.cell.com/iscience/home)！
 - *2021.12*: &nbsp;🤖 Our multiple automated guided vehicles (AGVs) passed through field testing and could coordinate movements with each other, [providing a valet experience](/#-project). -->
 
-# 📝 Selected Publications <span style="font-size: 1rem; font-weight: normal;"> | [See All Publications >](https://scholar.google.com/citations?user=TzhyHbYAAAAJ) | *: Equal Contributions, ‡: Project Leader </span>
+# 📝 Selected Publications <span style="font-size: 1rem; font-weight: normal;"> | [See All Publications](https://scholar.google.com/citations?user=TzhyHbYAAAAJ) <a class="scholar-citations" href="https://scholar.google.com/citations?user=TzhyHbYAAAAJ" title="Google Scholar citations · Updated daily"><span>Citations</span> <span id="total_cit" aria-live="polite">—</span></a> | *: Equal Contributions, ‡: Project Leader </span>
 {: #publications}
 
 <div class='paper-box'><div class='paper-box-image'><img src='images/VeriFine_framework.svg' alt="VeriFine framework: policy improvement and judge calibration loops with animated flow" width="100%"></div>
