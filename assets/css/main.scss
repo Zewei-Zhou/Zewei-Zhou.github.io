@@ -64,8 +64,30 @@
     }
     
     .paper-box-text{
-        max-width: 100%;
+        width: 100%;
         order: 1;
+
+        .paper-actions {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: .5em;
+
+            // Keep the widest Code badge and venue together on small phones.
+            @media (max-width: 400px) { zoom: .9; }
+            @media (max-width: 359px) { zoom: .8; }
+        }
+
+        .paper-venue {
+            margin-left: auto;
+            padding: .1em .6em;
+            border-radius: 4px;
+            background: #edf4fa;
+            color: $link-color;
+            font-size: .9em;
+            font-weight: 600;
+            line-height: 1.55;
+        }
 
         .paper-authors {
             font-size: 0.9em;
@@ -120,25 +142,10 @@ h1:before, .anchor:before {
     font-size: .8em;
 }
 
-/* Keep the date and event icon aligned when a news item wraps. */
-.news-panel {
-    margin-bottom: 1.4em;
-    padding: .6em 0;
-
-    .news-list {
-        list-style: none;
-        margin: 0;
-        padding: 0 .75em 0 0;
-        max-height: 16em;
-        overflow-y: auto;
-        scrollbar-width: thin;
-        scrollbar-color: #aac5da transparent;
-    }
-
+.news-panel, .education-list {
     li {
         position: relative;
         margin: 0;
-        padding: 0 0 .65em 7.4em;
 
         &:before {
             content: "";
@@ -167,6 +174,24 @@ h1:before, .anchor:before {
             background: #d4e2ec;
         }
     }
+}
+
+/* Keep the date and event icon aligned when a news item wraps. */
+.news-panel {
+    margin-bottom: 1.4em;
+    padding: .6em 0;
+
+    .news-list {
+        list-style: none;
+        margin: 0;
+        padding: 0 .75em 0 0;
+        max-height: 16em;
+        overflow-y: auto;
+        scrollbar-width: thin;
+        scrollbar-color: #aac5da transparent;
+    }
+
+    li { padding: 0 0 .4em 7.4em; }
 
     em {
         position: absolute;
@@ -228,17 +253,113 @@ h1:before, .anchor:before {
     &, strong, a { color: $highlight-color; }
 }
 
+/* Keep section spacing consistent from Selected Publications onward. */
+.page__content #publications,
+.page__content #publications ~ h1 {
+    margin-top: 1.85em;
+}
+
+.page__content #publications ~ h1 { scroll-margin-top: 1em; }
+
+.education-list, .awards-list, .talks-list {
+    list-style: none;
+    padding: 0;
+    margin: 1em 0 0;
+
+    > li {
+        display: grid;
+        align-items: baseline;
+        column-gap: .8em;
+        margin: 0;
+    }
+
+    em {
+        font-style: normal;
+        font-variant-numeric: tabular-nums;
+        color: $secondary-color;
+        white-space: nowrap;
+    }
+}
+
+.education-list {
+    li {
+        grid-template-columns: 8.8em 3.2em 25px 1fr;
+        padding: 0 0 1em 1.55em;
+        align-items: start;
+    }
+
+    li:last-child { padding-bottom: 0; }
+
+    // Keep admission and graduation distinctions together when the row wraps.
+    span strong {
+        display: inline-block;
+        font-size: .93em;
+        color: $heading-color;
+    }
+
+    img {
+        width: 25px;
+        height: 25px;
+        object-fit: contain;
+    }
+
+    @media (max-width: 680px) {
+        li {
+            grid-template-columns: 25px 1fr;
+            gap: .2em .65em;
+        }
+
+        em { grid-column: 1 / -1; }
+        strong { grid-column: 2; }
+        img { grid-column: 1; grid-row: 2; }
+        span { grid-column: 2; }
+    }
+}
+
+.awards-list, .talks-list {
+    li {
+        grid-template-columns: max-content minmax(0, 1fr);
+        column-gap: .6em;
+    }
+
+    em {
+        justify-self: start;
+        padding: .08em .55em;
+        border-radius: 4px;
+        background: #f1f5f9;
+        color: #4c657c;
+        font-size: .9em;
+        line-height: 1.55;
+    }
+}
+
+.awards-list {
+    column-count: 2;
+    column-gap: 1.8em;
+
+    @media (max-width: 700px) {
+        column-count: 1;
+    }
+
+    li { break-inside: avoid; }
+
+    li + li { margin-top: .7em; }
+
+    span { text-wrap: balance; }
+
+    strong {
+        color: $heading-color;
+        white-space: nowrap;
+    }
+}
+
 .talks-list {
     display: flex;
-    flex-wrap: nowrap;
-    gap: 1em;
+    gap: 1.8em;
     overflow-x: auto;
-    padding-left: 0;
-    list-style-position: inside;
 
     li {
         flex: 0 0 auto;
-        margin: 0;
         white-space: nowrap;
     }
 }

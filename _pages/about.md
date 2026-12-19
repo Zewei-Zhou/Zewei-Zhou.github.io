@@ -68,7 +68,8 @@ My work is generously supported by [Qualcomm Innovation Fellowship](https://www.
 
 <div style="margin-bottom: 1.2em;"><a href="https://arxiv.org/abs/2610.08761">Arxiv (Preprint), 2026</a><br><span class="paper-highlight"><strong><a href="https://developer.nvidia.com/blog/running-av-reasoning-models-within-onboard-compute-and-latency-limits/">NVIDIA AlpaJudge for Alpamayo, Developed through VeriFine</a></strong></span></div>
 
-<span style="display:inline-block; margin-left:-3px;"><a href="https://arxiv.org/pdf/2610.08761"><img src='images/paper.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://veri-fine.github.io/"><img src='images/project.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://github.com/NVlabs/alpajudge"><span style="display:inline-block; width:60px; overflow:hidden; vertical-align:-12%; line-height:0; position:relative; top:6px;"><img src="https://img.shields.io/github/stars/NVlabs/alpajudge?style=social&amp;label=Code&amp;logoColor=2c4a88" alt="Code" style="height: 21.6px; width: auto; max-width:none; display:block;" /></span></a></span>
+<span style="display:inline-block; margin-left:-3px;"><a href="https://arxiv.org/pdf/2610.08761"><img src='images/paper.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://veri-fine.github.io/"><img src='images/project.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://github.com/NVlabs/alpajudge"><span style="display:inline-block; width:60px; overflow:hidden; vertical-align:-12%; line-height:0; position:relative; top:6px;"><img src="https://img.shields.io/github/stars/NVlabs/alpajudge?style=social&amp;label=Code&amp;logoColor=2c4a88" alt="Code" style="height: 21.6px; width: auto; max-width:none; display:block;" /></span></a></span> <span class="paper-venue">arXiv</span>
+{: .paper-actions}
 
 </div>
 </div>
@@ -84,9 +85,10 @@ My work is generously supported by [Qualcomm Innovation Fellowship](https://www.
 
 </div>
 
-<div style="margin-bottom: 0.8em;"><a href="https://iclr.cc/Conferences/2027">International Conference on Learning Representations (ICLR), 2027</a></div>
+<div style="margin-bottom: 0.8em;"><a href="https://iclr.cc/Conferences/2027">International Conference on Learning Representations, 2027</a></div>
 
-<span style="display:inline-block; margin-left:-3px;"><a href="https://arxiv.org/pdf/2610.18866"><img src='images/paper.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://jiagengliu02.github.io/AutoAgent0/"><img src='images/project.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://github.com/jiagengliu02/AutoAgent0"><span style="display:inline-block; width:60px; overflow:hidden; vertical-align:-12%; line-height:0; position:relative; top:6px;"><img src="https://img.shields.io/github/stars/jiagengliu02/AutoAgent0?style=social&amp;label=Code&amp;logoColor=2c4a88" alt="Code" style="height: 21.6px; width: auto; max-width:none; display:block;" /></span></a></span>
+<span style="display:inline-block; margin-left:-3px;"><a href="https://arxiv.org/pdf/2610.18866"><img src='images/paper.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://jiagengliu02.github.io/AutoAgent0/"><img src='images/project.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://github.com/jiagengliu02/AutoAgent0"><span style="display:inline-block; width:60px; overflow:hidden; vertical-align:-12%; line-height:0; position:relative; top:6px;"><img src="https://img.shields.io/github/stars/jiagengliu02/AutoAgent0?style=social&amp;label=Code&amp;logoColor=2c4a88" alt="Code" style="height: 21.6px; width: auto; max-width:none; display:block;" /></span></a></span> <span class="paper-venue">ICLR</span>
+{: .paper-actions}
 
 </div>
 </div>
@@ -104,9 +106,10 @@ My work is generously supported by [Qualcomm Innovation Fellowship](https://www.
 
 <!-- SpanVLA introduce a efficient action bridging with sparse KV-Cache and history initialization and learn from negative-recovery samples to improve the robustness. -->
 
-<div style="margin-bottom: 0.8em;"><a href="https://iclr.cc/Conferences/2027">International Conference on Learning Representations (ICLR), 2027</a><br><span class="paper-highlight"><strong><a href="https://drivex-workshop.github.io/eccv2026/">Best Innovation Paper Award, ECCV 2026 DriveX Workshop</a></strong></span></div>
+<div style="margin-bottom: 0.8em;"><a href="https://iclr.cc/Conferences/2027">International Conference on Learning Representations, 2027</a><br><span class="paper-highlight"><strong><a href="https://drivex-workshop.github.io/eccv2026/">Best Innovation Paper Award, ECCV 2026 DriveX Workshop</a></strong></span></div>
 
-<span style="display:inline-block; margin-left:-3px;"><a href="https://arxiv.org/pdf/2604.19710"><img src='images/paper.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://spanvla.github.io/"><img src='images/project.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://github.com/motional/SpanVLA"><span style="display:inline-block; width:60px; overflow:hidden; vertical-align:-12%; line-height:0; position:relative; top:6px;"><img src="https://img.shields.io/github/stars/motional/SpanVLA?style=social&label=Code&logoColor=2c4a88" alt="Code" style="height: 21.6px; width: auto; max-width:none; display:block;" /></span></a></span>
+<span style="display:inline-block; margin-left:-3px;"><a href="https://arxiv.org/pdf/2604.19710"><img src='images/paper.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://spanvla.github.io/"><img src='images/project.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://github.com/motional/SpanVLA"><span style="display:inline-block; width:60px; overflow:hidden; vertical-align:-12%; line-height:0; position:relative; top:6px;"><img src="https://img.shields.io/github/stars/motional/SpanVLA?style=social&label=Code&logoColor=2c4a88" alt="Code" style="height: 21.6px; width: auto; max-width:none; display:block;" /></span></a></span> <span class="paper-venue">ICLR</span>
+{: .paper-actions}
 
 
 
@@ -124,9 +127,10 @@ My work is generously supported by [Qualcomm Innovation Fellowship](https://www.
 
 </div>
 
-<div style="margin-bottom: 0.8em;"><a href="https://www.rsj.or.jp/en/event/international/iros.html">IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026</a></div>
+<div style="margin-bottom: 0.8em;"><a href="https://www.rsj.or.jp/en/event/international/iros.html">IEEE/RSJ International Conference on Intelligent Robots and Systems, 2026</a></div>
 
-<span style="display:inline-block; margin-left:-3px;"><a href="https://arxiv.org/pdf/2510.00154"><img src='images/paper.png' alt="Paper" style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://sherryliu3670.github.io/robopilot/"><img src='images/project.png' alt="Project" style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a></span>
+<span style="display:inline-block; margin-left:-3px;"><a href="https://arxiv.org/pdf/2510.00154"><img src='images/paper.png' alt="Paper" style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://sherryliu3670.github.io/robopilot/"><img src='images/project.png' alt="Project" style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a></span> <span class="paper-venue">IROS</span>
+{: .paper-actions}
 
 </div>
 </div>
@@ -142,9 +146,10 @@ My work is generously supported by [Qualcomm Innovation Fellowship](https://www.
 
 </div>
 
-<div style="margin-bottom: 0.8em;"><a href="https://neurips.cc/Conferences/2026">Conference on Neural Information Processing Systems (NeurIPS), 2026.</a><br><span class="paper-highlight"><strong><a href="https://motional.com/news/cracking-long-tail-code-autonomous-driving-nureasoning">Official nu-Dataset Series of Motional</a> (<a href="https://www.nuscenes.org/">nuScenes</a>, <a href="https://www.nuscenes.org/nuplan">nuPlan</a>, <a href="https://nureasoning.github.io/">nuReasoning</a>)</strong></span></div>
+<div style="margin-bottom: 0.8em;"><a href="https://neurips.cc/Conferences/2026">Conference on Neural Information Processing Systems, 2026.</a><br><span class="paper-highlight"><strong><a href="https://motional.com/news/cracking-long-tail-code-autonomous-driving-nureasoning">Official nu-Dataset Series of Motional</a> (<a href="https://www.nuscenes.org/">nuScenes</a>, <a href="https://www.nuscenes.org/nuplan">nuPlan</a>, <a href="https://nureasoning.github.io/">nuReasoning</a>)</strong></span></div>
 
-<span style="display:inline-block; margin-left:-3px;"><a href="https://arxiv.org/abs/2605.31572"><img src='images/paper.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://nureasoning.github.io/"><img src='images/project.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://huggingface.co/datasets/qixuewei/nuReasoning"><span style="display:inline-block; width:60px; overflow:hidden; vertical-align:-12%; line-height:0; position:relative; top:6px;"><img src="https://img.shields.io/github/stars/motional/SpanVLA?style=social&label=Code&logoColor=2c4a88" alt="Code" style="height: 21.6px; width: auto; max-width:none; display:block;" /></span></a></span>
+<span style="display:inline-block; margin-left:-3px;"><a href="https://arxiv.org/abs/2605.31572"><img src='images/paper.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://nureasoning.github.io/"><img src='images/project.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://huggingface.co/datasets/qixuewei/nuReasoning"><span style="display:inline-block; width:60px; overflow:hidden; vertical-align:-12%; line-height:0; position:relative; top:6px;"><img src="https://img.shields.io/github/stars/motional/SpanVLA?style=social&label=Code&logoColor=2c4a88" alt="Code" style="height: 21.6px; width: auto; max-width:none; display:block;" /></span></a></span> <span class="paper-venue">NeurIPS</span>
+{: .paper-actions}
 
 
 
@@ -189,9 +194,10 @@ My work is generously supported by [Qualcomm Innovation Fellowship](https://www.
 
  <!-- AutoVLA is a novel VLA model that unifies reasoning and action generation within a single autoregressive generation model for end-to-end autonomous driving. -->
 
-<div style="margin-bottom: 0.8em;"><a href="https://neurips.cc/">Conference on Neural Information Processing Systems (NeurIPS), 2025</a></div>
+<div style="margin-bottom: 0.8em;"><a href="https://neurips.cc/">Conference on Neural Information Processing Systems, 2025</a></div>
 
-<span style="display:inline-block; margin-left:-3px;"><a href="https://arxiv.org/pdf/2506.13757"><img src='images/paper.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://autovla.github.io/"><img src='images/project.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://github.com/ucla-mobility/AutoVLA"><img src="https://img.shields.io/github/stars/ucla-mobility/AutoVLA?style=social&label=Code&logoColor=2c4a88" alt="Code" style="height: 21.6px; width: auto; vertical-align: -25.7%;" /></a></span>
+<span style="display:inline-block; margin-left:-3px;"><a href="https://arxiv.org/pdf/2506.13757"><img src='images/paper.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://autovla.github.io/"><img src='images/project.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://github.com/ucla-mobility/AutoVLA"><img src="https://img.shields.io/github/stars/ucla-mobility/AutoVLA?style=social&label=Code&logoColor=2c4a88" alt="Code" style="height: 21.6px; width: auto; vertical-align: -25.7%;" /></a></span> <span class="paper-venue">NeurIPS</span>
+{: .paper-actions}
 
 
 </div>
@@ -210,9 +216,10 @@ My work is generously supported by [Qualcomm Innovation Fellowship](https://www.
 
 <!-- V2XPnP includes the first open-source V2X spatio-temporal fusion framework for cooperative perception and prediction and the first real-world V2X sequential dataset featuring all V2X collaboration modes (VC, IC, V2V, I2I). -->
 
-<div style="margin-bottom: 0.8em;"><a href="https://iccv.thecvf.com/">IEEE/CVF International Conference on Computer Vision (ICCV), 2025</a><br><span class="paper-highlight"><strong>Best Paper Award, ICCV 2025 DriveX Workshop</strong></span></div>
+<div style="margin-bottom: 0.8em;"><a href="https://iccv.thecvf.com/">IEEE/CVF International Conference on Computer Vision, 2025</a><br><span class="paper-highlight"><strong>Best Paper Award, ICCV 2025 DriveX Workshop</strong></span></div>
 
-<span style="display:inline-block; margin-left:-3px;"><a href="https://arxiv.org/pdf/2412.01812"><img src='images/paper.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://mobility-lab.seas.ucla.edu/v2xpnp/"><img src='images/project.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://github.com/Zewei-Zhou/V2XPnP"><span style="display:inline-block; width:60px; overflow:hidden; vertical-align:-12%; line-height:0; position:relative; top:6px;"><img src="https://img.shields.io/github/stars/Zewei-Zhou/V2XPnP?style=social&label=Code&logoColor=2c4a88" alt="Code" style="height: 21.6px; width: auto; max-width:none; display:block;" /></span></a></span>
+<span style="display:inline-block; margin-left:-3px;"><a href="https://arxiv.org/pdf/2412.01812"><img src='images/paper.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://mobility-lab.seas.ucla.edu/v2xpnp/"><img src='images/project.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://github.com/Zewei-Zhou/V2XPnP"><span style="display:inline-block; width:60px; overflow:hidden; vertical-align:-12%; line-height:0; position:relative; top:6px;"><img src="https://img.shields.io/github/stars/Zewei-Zhou/V2XPnP?style=social&label=Code&logoColor=2c4a88" alt="Code" style="height: 21.6px; width: auto; max-width:none; display:block;" /></span></a></span> <span class="paper-venue">ICCV</span>
+{: .paper-actions}
 
 </div>
 </div>
@@ -230,9 +237,10 @@ My work is generously supported by [Qualcomm Innovation Fellowship](https://www.
 
 <!-- TurboTrain is an efficient training framework for multi-agent perception and prediction, eliminating the need for manually designing and tuning complex multi-stage training pipelines, reducing training time and improving performance. -->
 
-<div style="margin-bottom: 0.8em;"><a href="https://iccv.thecvf.com/">IEEE/CVF International Conference on Computer Vision (ICCV), 2025</a></div>
+<div style="margin-bottom: 0.8em;"><a href="https://iccv.thecvf.com/">IEEE/CVF International Conference on Computer Vision, 2025</a></div>
 
-<span style="display:inline-block; margin-left:-3px;"><a href="https://arxiv.org/pdf/2508.04682"><img src='images/paper.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://github.com/ucla-mobility/TurboTrain"><img src='images/project.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://github.com/ucla-mobility/TurboTrain"><span style="display:inline-block; width:60px; overflow:hidden; vertical-align:-12%; line-height:0; position:relative; top:6px;"><img src="https://img.shields.io/github/stars/ucla-mobility/TurboTrain?style=social&label=Code&logoColor=2c4a88" alt="Code" style="height: 21.6px; width: auto; max-width:none; display:block;" /></span></a></span>
+<span style="display:inline-block; margin-left:-3px;"><a href="https://arxiv.org/pdf/2508.04682"><img src='images/paper.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://github.com/ucla-mobility/TurboTrain"><img src='images/project.png' style='width: auto; height: 23px; vertical-align:-30%; margin-right:0px;'></a> | <a href="https://github.com/ucla-mobility/TurboTrain"><span style="display:inline-block; width:60px; overflow:hidden; vertical-align:-12%; line-height:0; position:relative; top:6px;"><img src="https://img.shields.io/github/stars/ucla-mobility/TurboTrain?style=social&label=Code&logoColor=2c4a88" alt="Code" style="height: 21.6px; width: auto; max-width:none; display:block;" /></span></a></span> <span class="paper-venue">ICCV</span>
+{: .paper-actions}
 
 </div>
 </div>
@@ -279,6 +287,7 @@ RiskMM is an interpretable end-to-end cooperative driving framework by incorpora
 </div>
 {% endcomment %}
 
+{% comment %}
 <div class='paper-box'><div class='paper-box-image'><img src='images/V2X-Real.png' alt="sym" width="100%"></div>
 <div class='paper-box-text' markdown="1">
 
@@ -298,6 +307,7 @@ RiskMM is an interpretable end-to-end cooperative driving framework by incorpora
 
 </div>
 </div>
+{% endcomment %}
 
 
 <!-- <div class='paper-box'><div class='paper-box-image'><img src='images/Comprehensive_Study_of_Speed_Prediction.png' alt="sym" width="100%"></div>
@@ -356,22 +366,25 @@ A comparative review and analysis of trajectory-prediction methods for autonomou
 <!-- </div> -->
 
 # 📖 Educations
-- *2023.09 - Now*, <span style='display:inline-block; min-width:4.5em;'>Ph.D.</span> <img src='images/ucla_seal.jpg' style='width: 25px; height: 25px; object-fit: contain; vertical-align: middle; margin-right:0px;'> University of California, Los Angeles (UCLA), U.S.
-- *2020.09 - 2023.06*, <span style='display:inline-block; min-width:2.95em;'>M.S.</span> <img src='images/Tongji_logo.png' style='width: 25px; height: 25px; object-fit: contain; vertical-align: middle; margin-right:0px;'> Tongji University (Tongji), Shanghai, China **(Test Waiver Admission)**
-- *2016.09 - 2020.06*, <span style='display:inline-block; min-width:3em;'>B.Eng.</span> <img src='images/CQU_logo.png' style='width: 25px; height: 25px; object-fit: contain; vertical-align: middle; margin-right:0px;'> Chongqing University (CQU), Chongqing, China **(Outstanding Graduate,Top 1%)**
+- *2023.09 - Now* **Ph.D.** <img src="images/ucla_seal.jpg" alt=""> <span>University of California, Los Angeles (UCLA), U.S.</span>
+- *2020.09 - 2023.06* **M.S.** <img src="images/Tongji_logo.png" alt=""> <span>Tongji University (Tongji), Shanghai, China **(Test Waiver Admission)**</span>
+- *2016.09 - 2020.06* **B.Eng.** <img src="images/CQU_logo.png" alt=""> <span>Chongqing University (CQU), Chongqing, China **(Outstanding Graduate,Top 1%)**</span>
+{: .education-list}
 
 # 🎖 Honors and Awards
-- *2026.05* &nbsp; [Qualcomm Innovation Fellowship](https://www.qualcomm.com/research/university-relations/innovation-fellowship/2026-north-america)
-- *2025.10* &nbsp; [Best Paper Award, ICCV 2025 DriveX Workshop](https://drivex-workshop.github.io/)
+- *2026* <span>[Qualcomm Innovation Fellowship](https://www.qualcomm.com/research/university-relations/innovation-fellowship/2026-north-america)</span>
+- *2025* <span>[Best Paper Award, ICCV 2025 DriveX Workshop](https://drivex-workshop.github.io/)</span>
+- *2025* <span>[Amazon AI PhD Fellowship](https://www.sciencehub.ucla.edu/2025-amazon-ai-phd-fellows/#main-footer)</span>
+- *2025* <span>[Tier 1 Winner of U.S. DOT Intersection Safety Challenge](https://www.transportation.gov/briefing-room/us-dot-announces-winners-intersection-safety-challenge-stage-1b-system-assessment-and)</span>
+- *2024* <span>[Best Paper Award for Outstanding Survey](), [IEEE T-IV](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7274857)</span>
+- *2023* <span>Shanghai Outstanding Graduate **(Top 1%)**</span>
+- *2022* <span>Weichai Scholarship **(Top 2%)**</span>
+- *2021* <span>Tongji Outstanding Master’s Scholarship</span>
+- *2018* <span>National Scholarship, China **(Top 1%)**</span>
+{: .awards-list}
+
 <!-- - *2025.10* &nbsp; [NeurIPS 2025 Scholar Award](https://neurips.cc/) -->
-- *2025.09* &nbsp; [Amazon AI PhD Fellowship](https://www.sciencehub.ucla.edu/2025-amazon-ai-phd-fellows/#main-footer)
-- *2025.01* &nbsp; [Tier 1 Winner of U.S. DOT Intersection Safety Challenge](https://www.transportation.gov/briefing-room/us-dot-announces-winners-intersection-safety-challenge-stage-1b-system-assessment-and)
-- *2024.08* &nbsp; [Best Paper Award for Outstanding Survey](), [IEEE T-IV](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7274857)
-- *2023.06* &nbsp; Shanghai Outstanding Graduate (**Top 1%**)
-- *2022.11* &nbsp; Weichai Scholarship (**Top 2%**)
-- *2021.09* &nbsp; Tongji Outstanding Master’s Scholarship
-- *2019.09* &nbsp; Gratitude to Scientists Scholarship (**Highest scholarship in CQU, Top 0.2%**)
-- *2018.09* &nbsp; National Scholarship, China (**Top 1%**)
+
 <!-- - *2018-2019* &nbsp; CQU First-class Scholarship (Four times, **Top 2  %**) --> 
 
 <!-- - *2024.01* &nbsp; [Winner of Intersection Safety System Challenge from USDOT Stage 1A with a ](https://www.transportation.gov/briefing-room/us-dot-announces-winners-intersection-safety-challenge) -->
@@ -386,9 +399,9 @@ A comparative review and analysis of trajectory-prediction methods for autonomou
 # 🎤 Talks
 {: #talks}
 
-- *2026*, [NVIDIA Research](https://www.nvidia.com/en-us/research/)
-- *2026*, [Woven by Toyota](https://woven.toyota/en/)
-- *2025*, [Motional](https://motional.com/)
+- *2026* [NVIDIA Research](https://www.nvidia.com/en-us/research/)
+- *2026* [Woven by Toyota](https://woven.toyota/en/)
+- *2025* [Motional](https://motional.com/)
 {: .talks-list}
 
 # 📚 Academic Services
