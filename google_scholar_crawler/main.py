@@ -1,35 +1,64 @@
-"""Read the total citation count from the public Google Scholar profile."""
+"""Publish a validated Google Scholar total without storing the API response."""
 import json
 import os
-import re
-import time
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.error import HTTPError
 from urllib.parse import urlencode
-from urllib.request import Request, urlopen
+from urllib.request import urlopen
+from zoneinfo import ZoneInfo
 
 
-def fetch_total(author_id):
-    url = "https://scholar.google.com/citations?" + urlencode({"user": author_id, "hl": "en"})
-    request = Request(url, headers={"User-Agent": "Mozilla/5.0"})
-    for attempt in range(3):
-        try:
-            with urlopen(request, timeout=20) as response:
-                html = response.read().decode("utf-8", errors="replace")
-            table = re.search(r'<table\b[^>]*id=[\'"]gsc_rsb_st[\'"][^>]*>(.*?)</table>', html, re.S)
-            count = re.search(r'<td\b[^>]*class=[\'"]gsc_rsb_std[\'"][^>]*>\s*([0-9,]+)\s*</td>', table.group(1) if table else "")
-            if not count:
-                raise ValueError("Google Scholar did not return its citation summary table")
-            return int(count.group(1).replace(",", ""))
-        except Exception:
-            if attempt == 2:
-                raise
-            time.sleep(5)
+LOCAL = ZoneInfo("America/Los_Angeles")
+
+
+def already_updated(previous, author_id, now):
+    try:
+        stamp = datetime.fromisoformat(previous["updated"].replace("Z", "+00:00"))
+        return (previous["scholar_id"] == author_id
+                and type(previous["citedby"]) is int and previous["citedby"] >= 0
+                and stamp.astimezone(LOCAL).date() == now.astimezone(LOCAL).date())
+    except (KeyError, ValueError, TypeError, AttributeError):
+        return False
+
+
+def fetch_total(author_id, key):
+    if not key:
+        raise ValueError("Missing SERPAPI_API_KEY")
+    query = urlencode({"engine": "google_scholar_author", "author_id": author_id,
+                       "hl": "en", "no_cache": "true", "api_key": key})
+    try:
+        with urlopen("https://serpapi.com/search.json?" + query, timeout=60) as response:
+            data = json.load(response)
+        if (data["search_metadata"]["status"] != "Success"
+                or data["search_parameters"]["author_id"] != author_id):
+            raise ValueError
+        total = data["cited_by"]["table"][0]["citations"]["all"]
+        if type(total) is not int or total < 0:
+            raise ValueError
+        return total
+    except HTTPError as exc:
+        raise RuntimeError(f"SerpApi HTTP {exc.code}") from None
+    except Exception as exc:
+        # Never print request URLs or response bodies: they may contain the key.
+        raise RuntimeError(f"SerpApi query or validation failed ({type(exc).__name__})") from None
 
 
 def main():
     author_id = os.environ["GOOGLE_SCHOLAR_ID"]
-    total = fetch_total(author_id)
+    previous = Path("results/previous.json")
+    if os.getenv("GITHUB_EVENT_NAME") == "schedule" and previous.exists():
+        if already_updated(json.loads(previous.read_text()), author_id, datetime.now(timezone.utc)):
+            print("Already updated today in Los Angeles. Skipping query.")
+            return
+    try:
+        total = fetch_total(author_id, os.getenv("SERPAPI_API_KEY", "").strip())
+    except (ValueError, RuntimeError) as exc:
+        if os.getenv("RETRY_LATER") == "true":
+            print(f"::warning::{exc}. Keeping previous data until the next scheduled run.")
+            return
+        raise SystemExit(str(exc)) from None
+
     data = {"scholar_id": author_id, "citedby": total,
             "updated": datetime.now(timezone.utc).isoformat(), "publications": {}}
     output = Path("results")
