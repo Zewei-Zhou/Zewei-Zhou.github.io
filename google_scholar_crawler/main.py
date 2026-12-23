@@ -47,8 +47,14 @@ def fetch_total(author_id, key):
 def main():
     author_id = os.environ["GOOGLE_SCHOLAR_ID"]
     previous = Path("results/previous.json")
-    if os.getenv("GITHUB_EVENT_NAME") == "schedule" and previous.exists():
-        if already_updated(json.loads(previous.read_text()), author_id, datetime.now(timezone.utc)):
+    event = os.getenv("GITHUB_EVENT_NAME")
+    now = datetime.now(LOCAL)
+    # A delayed evening retry must not become tomorrow's first query.
+    if event == "schedule" and now.hour < 8:
+        print("Before 08:00 in Los Angeles. Skipping delayed run.")
+        return
+    if event in ("schedule", "push") and previous.exists():
+        if already_updated(json.loads(previous.read_text()), author_id, now):
             print("Already updated today in Los Angeles. Skipping query.")
             return
     try:

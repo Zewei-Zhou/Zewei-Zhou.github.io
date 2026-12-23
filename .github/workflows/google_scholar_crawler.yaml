@@ -3,9 +3,11 @@ name: Get Citation Data
 on:
   workflow_dispatch:
   schedule:
-    # Four daily windows in Los Angeles, including daylight saving time.
-    - cron: '17 8,14,20 * * *'
-    - cron: '17 2 * * *'
+    # Retry only until the first successful publication of the local day.
+    - cron: '0 8,12,16 * * *'
+      timezone: 'America/Los_Angeles'
+    - cron: '0 20 * * *'
+      timezone: 'America/Los_Angeles'
   push:
     branches: [main]
     paths:
@@ -29,7 +31,7 @@ jobs:
         with:
           python-version: '3.10'
       - name: Read last published statistics
-        if: github.event_name == 'schedule'
+        if: github.event_name != 'workflow_dispatch'
         run: |
           mkdir -p google_scholar_crawler/results
           git fetch --depth=1 origin google-scholar-stats
@@ -39,7 +41,7 @@ jobs:
         working-directory: google_scholar_crawler
         env:
           SERPAPI_API_KEY: ${{ secrets.SERPAPI_API_KEY }}
-          RETRY_LATER: ${{ github.event.schedule == '17 8,14,20 * * *' }}
+          RETRY_LATER: ${{ github.event.schedule == '0 8,12,16 * * *' }}
           GOOGLE_SCHOLAR_ID: ${{ secrets.GOOGLE_SCHOLAR_ID || vars.GOOGLE_SCHOLAR_ID || 'TzhyHbYAAAAJ' }}
         run: |
           python main.py
