@@ -405,10 +405,11 @@ A comparative review and analysis of trajectory-prediction methods for autonomou
 {: .talks-list}
 
 # 📚 Academic Services
-**Organizer**:
-- [DriveX Workshop on Foundation Models for V2X-Based Cooperative Autonomous Driving](https://drivex-workshop.github.io/iccv2025/) in ECCV 2026, CVPR 2026, CVPR 2025 and ICCV 2025.
-- [X-Sense: Cooperative Perception and Distributed Foundation Models for Smart Mobility](https://x-sense-tutorial.github.io/x-sense-tutorial/) at ECCV 2026.
-- [Beyond Self-Driving: Exploring Three Levels of Driving Automation](https://drivex-tutorial.github.io/) at ICCV 2025.
+**Organizer/Program committee member**:
+- [SafeLoop: Evaluating and Learning Safe Closed-loop Driving with Simulation and World Models](https://safeloop-workshop-vail.github.io/), CVPR 2027.
+- [DriveX Workshop on Foundation Models for V2X-Based Cooperative Autonomous Driving](https://drivex-workshop.github.io/iccv2025/), ECCV 2026, CVPR 2026, CVPR 2025 and ICCV 2025.
+- [X-Sense: Cooperative Perception and Distributed Foundation Models for Smart Mobility](https://x-sense-tutorial.github.io/x-sense-tutorial/), ECCV 2026.
+- [Beyond Self-Driving: Exploring Three Levels of Driving Automation](https://drivex-tutorial.github.io/), ICCV 2025.
 
 **Reviewer**:
 - Conference Reviewer: [NeurIPS](https://neurips.cc/), [ICLR](https://iclr.cc/), [CVPR](https://cvpr.thecvf.com/), [AAAI](https://aaai.org/conference/aaai/aaai-26/), [RSS](https://roboticsconference.org/), [ICRA](https://www.ieee-ras.org/conferences-workshops/fully-sponsored/icra), [IROS](https://www.ieee-ras.org/conferences-workshops/financially-co-sponsored/iros), [IV](https://ieee-iv.org/), [ITSC](https://ieee-itsc.org/)
