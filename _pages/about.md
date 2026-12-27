@@ -407,7 +407,7 @@ A comparative review and analysis of trajectory-prediction methods for autonomou
 # 📚 Academic Services
 **Organizer/Program committee member**:
 - [SafeLoop: Evaluating and Learning Safe Closed-loop Driving with Simulation and World Models](https://safeloop-workshop-vail.github.io/), CVPR 2027.
-- [DriveX Workshop on Foundation Models for V2X-Based Cooperative Autonomous Driving](https://drivex-workshop.github.io/iccv2025/), ECCV 2026, CVPR 2026, CVPR 2025 and ICCV 2025.
+- [DriveX: Foundation Models for Autonomous Driving](https://drivex-workshop.github.io/), CVPR 2027, ECCV 2026, CVPR 2026, CVPR 2025 and ICCV 2025.
 - [X-Sense: Cooperative Perception and Distributed Foundation Models for Smart Mobility](https://x-sense-tutorial.github.io/x-sense-tutorial/), ECCV 2026.
 - [Beyond Self-Driving: Exploring Three Levels of Driving Automation](https://drivex-tutorial.github.io/), ICCV 2025.
 
